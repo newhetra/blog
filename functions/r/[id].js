@@ -1,9 +1,12 @@
 // 短链落地：/r/{编号}?pan=quark|baidu&src=来源
-// 有推广链接 → 302 过去；没有 → 显示分享链接和口令的中间页
-// 点击统计：绑定 KV 命名空间（变量名 CLICKS）后自动生效，未绑定时静默跳过
-//   /r/{编号}?src=csdn-171430247  → 计数键 "{id}|csdn-171430247"
-//   /r/_stats                     → 查看全部计数
+// 优先级：promo 302 → 分享链接 302（直达网盘，转存率优先）→ 两者皆无才出中间页
+// 点击统计：Abacus 免费计数 API（无需 KV/注册），key = 资源编号（汇总）与 编号__来源（归因）
+//   /r/{编号}?src=csdn-171430247  → 计数键 "编号__csdn-171430247"
+//   /r/_stats                     → 查看全部计数（按资源编号汇总）
 import DB from "../links.json";
+
+const NS = "wbtui";
+const ABACUS = (op, key) => `https://abacus.jasoncameron.dev/${op}/${NS}/${encodeURIComponent(key)}`;
 
 const PAGE = (title, code, summary, rows) => `<!doctype html>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -17,28 +20,29 @@ const PAGE = (title, code, summary, rows) => `<!doctype html>
 <p style="color:#5f6672;font-size:12.5px;margin:0">复制口令后打开夸克 App 会自动识别。</p>
 </div></body>`;
 
-async function count(env, id, src) {
-  if (!env || !env.CLICKS) return; // 未绑定 KV：静默跳过
-  try {
-    const key = `${id}|${src}`;
-    const cur = parseInt((await env.CLICKS.get(key)) || "0", 10) || 0;
-    await env.CLICKS.put(key, String(cur + 1));
-  } catch (e) { /* 统计失败不影响主流程 */ }
+async function count(id, src) {
+  const keys = [id, `${id}__${src}`];
+  for (const k of keys) {
+    try {
+      await fetch(ABACUS("hit", k), { signal: AbortSignal.timeout(3500) });
+    } catch (e) { /* 统计失败不影响主流程 */ }
+  }
 }
 
 export async function onRequestGet({ params, request, env }) {
   const id = params.id;
   const url = new URL(request.url);
 
-  // 统计查看端点
+  // 统计查看端点：按 links.json 的资源编号逐个读 Abacus
   if (id === "_stats") {
-    if (!env || !env.CLICKS) {
-      return new Response('{"ok":false,"msg":"统计未启用：请在 Cloudflare 控制台为本项目绑定 KV，变量名 CLICKS"}',
-        { headers: { "content-type": "application/json; charset=utf-8" } });
-    }
-    const list = await env.CLICKS.list();
     const out = {};
-    for (const k of list.keys) out[k.name] = parseInt((await env.CLICKS.get(k.name)) || "0", 10);
+    for (const code of Object.keys(DB)) {
+      try {
+        const r = await fetch(ABACUS("get", code), { signal: AbortSignal.timeout(4000) });
+        const j = await r.json();
+        out[code] = (j && typeof j.value === "number") ? j.value : 0;
+      } catch (e) { out[code] = null; }
+    }
     return new Response(JSON.stringify({ ok: true, clicks: out }, null, 1),
       { headers: { "content-type": "application/json; charset=utf-8" } });
   }
@@ -48,10 +52,11 @@ export async function onRequestGet({ params, request, env }) {
   const e = DB[id];
   if (!e) return new Response("资源不存在", { status: 404 });
 
-  await count(env, id, src);
+  await count(id, src);
 
   const pick = e[pan] || e.quark || e.baidu;
   if (pick && pick.promo) return Response.redirect(pick.promo, 302);
+  if (pick && pick.share) return Response.redirect(pick.share, 302);
 
   const row = (label, obj) => {
     if (!obj || (!obj.share && !obj.passcode)) return "";
