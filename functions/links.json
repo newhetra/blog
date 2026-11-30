@@ -264,5 +264,61 @@
    "passcode": "",
    "promo": ""
   }
+ },
+ "SW-020": {
+  "title": "AtomCode 开源版 Claude Code",
+  "summary": "AtomCode 是用 Rust 编写的开源 AI 编程终端（Claude Code 的开源替代）：在命令行里连任意大模型完成代码编辑、重构、MCP 工具调用与 Agent 任务。MIT 许可、单文件 46MB 免安装，支持国产模型直连，对",
+  "quark": {
+   "share": "https://pan.quark.cn/s/1625535c98a4",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-021": {
+  "title": "Cherry Studio AI 客户端",
+  "summary": "Cherry Studio 是 5.4 万星的 AI 桌面工作台：一个客户端接入所有主流大模型（OpenAI/Claude/Gemini/国产模型），多会话管理、知识库、Agent 助手、MCP 工具、翻译和绘画全在一个界面。官方便携版解压",
+  "quark": {
+   "share": "https://pan.quark.cn/s/1c84cad13093",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-022": {
+  "title": "从零开始构建智能体（Datawhale）",
+  "summary": "Datawhale 出品的《从零开始构建智能体》官方 PDF 教程（V1.0.3，中文版）：从 LLM 原理、提示工程到多智能体系统与评估，配套代码开源，是当前中文社区最系统的 Agent 入门到进阶教材。CC BY-NC-SA 4.0，学",
+  "quark": {
+   "share": "https://pan.quark.cn/s/3681b410b76b",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-023": {
+  "title": "New API 开源 AI 网关",
+  "summary": "New API 是 5.3 万星的开源 AI 网关：统一转发和管理 OpenAI、Claude、Gemini 等几十种模型接口，内置计费、令牌管理、渠道负载均衡与用户分发系统，是自建 API 站点和团队共享额度的标配。官方 Windows ",
+  "quark": {
+   "share": "https://pan.quark.cn/s/95468d6f0875",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
  }
 }
