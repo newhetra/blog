@@ -320,5 +320,61 @@
    "passcode": "",
    "promo": ""
   }
+ },
+ "SW-024": {
+  "title": "Upscayl AI 图片无损放大",
+  "summary": "Upscayl 是 5.3 万星的开源 AI 图片放大器：用深度学习把模糊小图放大 2x/3x/4x，还原清晰细节——老照片修复、低分辨率截图重制、素材放大全都行。本地运行不传云端，免费无限次，官方便携版解压即用。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/3492aed8d601",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-025": {
+  "title": "ShareX 截图录屏标注全能工具",
+  "summary": "ShareX 是 4.2 万星的截图/录屏/标注全家桶：区域截图、滚动截屏、录屏 GIF、屏幕取色、贴图、OCR 文字识别、自动上传到网盘或图床——Windows 上截图工具的天花板，官方便携版解压即用。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/7ad1089f7dac",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-026": {
+  "title": "7-Zip 经典压缩解压工具",
+  "summary": "7-Zip 是压缩解压领域二十年的绝对标准：自己发明的 7z 格式压缩率远超 zip，支持解压几十种格式，集成右键菜单。LGPL 开源、无广告、安装包只有 1.6MB——装机必装第一名。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/0383f138a5ca",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-027": {
+  "title": "qBittorrent 轻量 BT 客户端",
+  "summary": "qBittorrent 是 4.2 万星的开源 BT 客户端：无广告、无捆绑、界面干净，功能对标 uTorrent 完整替代——种子/磁力链接、RSS 订阅、远程 Web 管理、顺序下载预览。下载学习资源的经典之选。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/1781fc1d3730",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
  }
 }
