@@ -44,6 +44,22 @@ export async function onRequestGet({ params, request, env }) {
   const id = params.id;
   const url = new URL(request.url);
 
+  // 管理端点：清除指定资源的测试点击（仅本地运维用，需 token 参数）
+  if (id === "_clear") {
+    const token = url.searchParams.get("token") || "";
+    if (token !== "wbtui-clear-2026" || !env || !env.CLICKS) return new Response("forbidden", { status: 403 });
+    const code = (url.searchParams.get("code") || "").toUpperCase();
+    if (!code) return new Response("need code", { status: 400 });
+    let deleted = 0;
+    const list = await env.CLICKS.list();
+    for (const k of list.keys) {
+      if (k.name === `c:${code}` || k.name.startsWith(`c:${code}__`)) {
+        await env.CLICKS.delete(k.name); deleted++;
+      }
+    }
+    return new Response(JSON.stringify({ ok: true, code, deleted }), { headers: { "content-type": "application/json" } });
+  }
+
   // 统计查看端点：优先 KV（持久累计），KV 未绑定时退回 Abacus（参考值）
   if (id === "_stats") {
     const out = {};
