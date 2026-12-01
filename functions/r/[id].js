@@ -20,7 +20,11 @@ const PAGE = (title, code, summary, rows) => `<!doctype html>
 <p style="color:#5f6672;font-size:12.5px;margin:0">复制口令后打开夸克 App 会自动识别。</p>
 </div></body>`;
 
+// 只有真实发布平台来源才计数；direct/test/未知来源一律视为测试点击，不写入。
+const REAL_SOURCES = new Set(["csdn", "csdn_acc2", "cnblogs", "juejin_main", "juejin_acc2"]);
+
 async function count(env, id, src) {
+  if (!REAL_SOURCES.has(src)) return;  // 过滤 direct/test/一切测试点击
   // 主：Cloudflare KV（持久、长效）；兜底：Abacus
   const keys = [id, `${id}__${src}`];
   if (env && env.CLICKS) {
@@ -46,12 +50,16 @@ export async function onRequestGet({ params, request, env }) {
     const srcs = {};
     if (env && env.CLICKS) {
       const list = await env.CLICKS.list();
+      // 只汇总真实平台来源（编号__平台），direct/test 测试点击不进入统计
       for (const k of list.keys) {
         const v = parseInt((await env.CLICKS.get(k.name)) || "0", 10) || 0;
         if (k.name.startsWith("c:")) {
           const name = k.name.slice(2);
-          if (!name.includes("__")) out[name] = v;
-          else srcs[name] = v;
+          const [code, src] = name.split("__");
+          if (src && REAL_SOURCES.has(src)) {
+            srcs[name] = v;
+            out[code] = (out[code] || 0) + v;
+          }
         }
       }
       for (const code of Object.keys(DB)) if (!(code in out)) out[code] = 0;
