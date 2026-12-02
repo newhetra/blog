@@ -15,7 +15,7 @@
  },
  "SW-003": {
   "title": "fast-anything 局部 Rust 加速器",
-  "summary": "Plugin: the repo is an agent plugin marketplace ([`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json))",
+  "summary": "Plugin: the repo is an agent plugin marketplace ([`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)) that bundles the skill and the MCP serv",
   "quark": {
    "share": "https://pan.quark.cn/s/d40034ba5f80?pwd=Zh3f",
    "passcode": "Zh3f",
@@ -43,7 +43,7 @@
  },
  "SW-004": {
   "title": "LocalSend 局域网互传",
-  "summary": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryptio",
+  "summary": "LocalSend is a cross-platform app that enables secure communication between devices using a REST API and HTTPS encryption. Unlike other messaging apps that rely",
   "quark": {
    "share": "https://pan.quark.cn/s/fa2c9526fb45",
    "passcode": "",
@@ -71,7 +71,7 @@
  },
  "SW-006": {
   "title": "yt-dlp 下载器",
-  "summary": "yt-dlp is a feature-rich command-line audio/video downloader with support for [thousands of sites](supportedsites.md). T",
+  "summary": "yt-dlp is a feature-rich command-line audio/video downloader with support for [thousands of sites](supportedsites.md). The project is a fork of [youtube-dl](htt",
   "quark": {
    "share": "https://pan.quark.cn/s/156c0e3add94?pwd=rEwK",
    "passcode": "rEwK",
@@ -85,7 +85,7 @@
  },
  "SW-007": {
   "title": "Flameshot 截图标注",
-  "summary": "2. Add a new entry. `Print` is the key name, `flameshot gui` is the shell command; for more options see [the fluxbox wik",
+  "summary": "2. Add a new entry. `Print` is the key name, `flameshot gui` is the shell command; for more options see [the fluxbox wiki](https://sillyslux.github.io/fluxbox-w",
   "quark": {
    "share": "https://pan.quark.cn/s/4af38da0f46e?pwd=2vPH",
    "passcode": "2vPH",
@@ -99,7 +99,7 @@
  },
  "SW-008": {
   "title": "bat 语法高亮查看器",
-  "summary": "There is also the `--force-colorization` option, which is an alias for `--decorations=always --color=always`. This is us",
+  "summary": "There is also the `--force-colorization` option, which is an alias for `--decorations=always --color=always`. This is useful if you want to keep colorization an",
   "quark": {
    "share": "https://pan.quark.cn/s/e2e77e36e114",
    "passcode": "",
@@ -127,7 +127,7 @@
  },
  "SW-010": {
   "title": "CyberChef 离线版",
-  "summary": "The tool is designed to enable both technical and non-technical analysts to manipulate data in complex ways without havi",
+  "summary": "The tool is designed to enable both technical and non-technical analysts to manipulate data in complex ways without having to deal with complex tools or algorit",
   "quark": {
    "share": "https://pan.quark.cn/s/c442efa8f4df",
    "passcode": "",
@@ -141,7 +141,7 @@
  },
  "SW-011": {
   "title": "LovelyMem 内存取证",
-  "summary": "Lovelymem V2 是一款基于 Rust、Tauri 2 与原生 TypeScript 构建的内存取证桌面应用。它把镜像加载、工具执行、结构化结果查看、证据检索、时间线调查、规则分析和报告整理集中在同一个工作区，减少在命令行、CSV ",
+  "summary": "Lovelymem V2 是一款基于 Rust、Tauri 2 与原生 TypeScript 构建的内存取证桌面应用。它把镜像加载、工具执行、结构化结果查看、证据检索、时间线调查、规则分析和报告整理集中在同一个工作区，减少在命令行、CSV 文件和多个查看器之间反复切换的成本。",
   "quark": {
    "share": "https://pan.quark.cn/s/b473170095c4",
    "passcode": "",
@@ -155,168 +155,108 @@
  },
  "SW-012": {
   "title": "Picocrypt 极简文件加密",
-  "summary": "Picocrypt 是一个只有几 MB 的极简加密工具：单文件 exe 双击即用，基于 XChaCha20-Poly1305 与 Argon2，加密强度对齐密码学标准，却没有任何配置门槛。把文件拖进窗口、输一个密码、点 Encrypt 就完",
+  "summary": "Picocrypt 是一个只有几 MB 的极简加密工具：单文件 exe 双击即用，基于 XChaCha20-Poly1305 与 Argon2，加密强度对齐密码学标准，却没有任何配置门槛。把文件拖进窗口、输一个密码、点 Encrypt 就完成，支持对大文件、文件夹递归加密和分卷，是快盘同步、私信传文件前的最后一道保险。",
   "quark": {
    "share": "https://pan.quark.cn/s/5efa841bb5d8",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-013": {
   "title": "KeePassXC 开源密码管理器",
-  "summary": "KeePassXC 是最流行的开源密码管理器之一：密码库是本地加密文件（KDBX4，AES-256），不上云、不要账号、不收订阅费。内置浏览器扩展联动、TOTP 两步验证、密码生成器、SSH Agent、KeeShare 库共享，Windo",
+  "summary": "KeePassXC 是最流行的开源密码管理器之一：密码库是本地加密文件（KDBX4，AES-256），不上云、不要账号、不收订阅费。内置浏览器扩展联动、TOTP 两步验证、密码生成器、SSH Agent、KeeShare 库共享，Windows/macOS/Linux 全平台， portable 版解压即用。",
   "quark": {
    "share": "https://pan.quark.cn/s/382f9ceeaeae",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-014": {
   "title": "ImHex 逆向向十六进制编辑器",
-  "summary": "ImHex 是 GitHub 5.6 万星、为逆向工程师和程序员打造的十六进制编辑器：不只是看字节，而是能通过 Patterns 模板解析出文件结构、内置反汇编器、YARA 规则扫描、正则搜索、数据哈希与熵分析、节点式数据处理器，把“看懂一",
+  "summary": "ImHex 是 GitHub 5.6 万星、为逆向工程师和程序员打造的十六进制编辑器：不只是看字节，而是能通过 Patterns 模板解析出文件结构、内置反汇编器、YARA 规则扫描、正则搜索、数据哈希与熵分析、节点式数据处理器，把“看懂一个文件格式”变成可视化操作。",
   "quark": {
    "share": "https://pan.quark.cn/s/282fa0b6a6da",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-015": {
   "title": "Everything Windows 文件秒搜神器",
-  "summary": "Everything 是 Windows 上几乎没有对手的文件名搜索工具：基于 NTFS 主文件表索引，百万级文件建索引只要几秒，输入即搜即现，实时监听文件系统变化零延迟更新。支持通配符、正则、路径过滤、内容筛选与 HTTP/FTP 服务器",
+  "summary": "Everything 是 Windows 上几乎没有对手的文件名搜索工具：基于 NTFS 主文件表索引，百万级文件建索引只要几秒，输入即搜即现，实时监听文件系统变化零延迟更新。支持通配符、正则、路径过滤、内容筛选与 HTTP/FTP 服务器共享，占内存不到 20MB。",
   "quark": {
    "share": "https://pan.quark.cn/s/2411331abcdc",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-016": {
   "title": "LosslessCut 视频无损剪辑",
-  "summary": "LosslessCut 是 4.6 万星的“视频瑞士军刀”：它不重新编码，直接在关键帧上剪切，所以切割几 GB 的视频只要几秒钟、零画质损失。剪掉广告片段、截取精彩段落、合并多段素材、抽取音轨/字幕轨，全部秒级完成，还支持无损导出片段截图与",
+  "summary": "LosslessCut 是 4.6 万星的“视频瑞士军刀”：它不重新编码，直接在关键帧上剪切，所以切割几 GB 的视频只要几秒钟、零画质损失。剪掉广告片段、截取精彩段落、合并多段素材、抽取音轨/字幕轨，全部秒级完成，还支持无损导出片段截图与旋转元数据修正。",
   "quark": {
    "share": "https://pan.quark.cn/s/689edabd5483",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-017": {
   "title": "QuickLook Windows 空格预览",
-  "summary": "QuickLook 把 macOS 上最好用的“按空格预览”搬到了 Windows：选中文件按一下空格，瞬间弹出预览——图片、PDF、Office 文档、视频、压缩包、代码文本通通支持，再按一下空格或 Esc 关闭，不占用窗口、不打断工作流",
+  "summary": "QuickLook 把 macOS 上最好用的“按空格预览”搬到了 Windows：选中文件按一下空格，瞬间弹出预览——图片、PDF、Office 文档、视频、压缩包、代码文本通通支持，再按一下空格或 Esc 关闭，不占用窗口、不打断工作流。2.6 万星，Windows 效率工具装机必备。",
   "quark": {
    "share": "https://pan.quark.cn/s/d36e512c3970",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-018": {
   "title": "SumatraPDF 极速 PDF 阅读器",
-  "summary": "SumatraPDF 是 Windows 上启动最快、最干净的 PDF 阅读器：单个 exe 几 MB，秒开数百页大文档，还支持 EPUB、MOBI、XPS、DjVu、CBZ 漫画格式。无广告、无弹窗、无后台进程，内置目录跳转、全文搜索、批",
+  "summary": "SumatraPDF 是 Windows 上启动最快、最干净的 PDF 阅读器：单个 exe 几 MB，秒开数百页大文档，还支持 EPUB、MOBI、XPS、DjVu、CBZ 漫画格式。无广告、无弹窗、无后台进程，内置目录跳转、全文搜索、批注与签名，是 Adobe Reader 之外几乎所有老用户的最终归宿。",
   "quark": {
    "share": "https://pan.quark.cn/s/618fbb45d657",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-019": {
   "title": "ExifTool 元数据瑞士军刀",
-  "summary": "ExifTool 是元数据处理的业界标准：照片 EXIF、GPS、XMP、IPTC、视频元数据、PDF 文档信息，几乎所有存在的元数据格式它都能读写。摄影圈用来批量重命名和地理标记，取证和隐私场景用它批量清除照片定位信息，一条命令搞定，Wi",
+  "summary": "ExifTool 是元数据处理的业界标准：照片 EXIF、GPS、XMP、IPTC、视频元数据、PDF 文档信息，几乎所有存在的元数据格式它都能读写。摄影圈用来批量重命名和地理标记，取证和隐私场景用它批量清除照片定位信息，一条命令搞定，Windows 官方 exe 解压即用。",
   "quark": {
    "share": "https://pan.quark.cn/s/65e36fffa92f",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-020": {
   "title": "AtomCode 开源版 Claude Code",
-  "summary": "AtomCode 是用 Rust 编写的开源 AI 编程终端（Claude Code 的开源替代）：在命令行里连任意大模型完成代码编辑、重构、MCP 工具调用与 Agent 任务。MIT 许可、单文件 46MB 免安装，支持国产模型直连，对",
+  "summary": "AtomCode 是用 Rust 编写的开源 AI 编程终端（Claude Code 的开源替代）：在命令行里连任意大模型完成代码编辑、重构、MCP 工具调用与 Agent 任务。MIT 许可、单文件 46MB 免安装，支持国产模型直连，对国内开发者零门槛。",
   "quark": {
    "share": "https://pan.quark.cn/s/1625535c98a4",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-021": {
   "title": "Cherry Studio AI 客户端",
-  "summary": "Cherry Studio 是 5.4 万星的 AI 桌面工作台：一个客户端接入所有主流大模型（OpenAI/Claude/Gemini/国产模型），多会话管理、知识库、Agent 助手、MCP 工具、翻译和绘画全在一个界面。官方便携版解压",
+  "summary": "Cherry Studio 是 5.4 万星的 AI 桌面工作台：一个客户端接入所有主流大模型（OpenAI/Claude/Gemini/国产模型），多会话管理、知识库、Agent 助手、MCP 工具、翻译和绘画全在一个界面。官方便携版解压即用，数据存本地。",
   "quark": {
    "share": "https://pan.quark.cn/s/1c84cad13093",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-022": {
   "title": "从零开始构建智能体（Datawhale）",
-  "summary": "Datawhale 出品的《从零开始构建智能体》官方 PDF 教程（V1.0.3，中文版）：从 LLM 原理、提示工程到多智能体系统与评估，配套代码开源，是当前中文社区最系统的 Agent 入门到进阶教材。CC BY-NC-SA 4.0，学",
+  "summary": "Datawhale 出品的《从零开始构建智能体》官方 PDF 教程（V1.0.3，中文版）：从 LLM 原理、提示工程到多智能体系统与评估，配套代码开源，是当前中文社区最系统的 Agent 入门到进阶教材。CC BY-NC-SA 4.0，学习用途免费分发。",
   "quark": {
    "share": "https://pan.quark.cn/s/3681b410b76b",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
  },
  "SW-023": {
   "title": "New API 开源 AI 网关",
-  "summary": "New API 是 5.3 万星的开源 AI 网关：统一转发和管理 OpenAI、Claude、Gemini 等几十种模型接口，内置计费、令牌管理、渠道负载均衡与用户分发系统，是自建 API 站点和团队共享额度的标配。官方 Windows ",
+  "summary": "New API 是 5.3 万星的开源 AI 网关：统一转发和管理 OpenAI、Claude、Gemini 等几十种模型接口，内置计费、令牌管理、渠道负载均衡与用户分发系统，是自建 API 站点和团队共享额度的标配。官方 Windows 单文件版，内置 SQLite 开箱即跑。",
   "quark": {
    "share": "https://pan.quark.cn/s/95468d6f0875",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
@@ -328,11 +268,6 @@
    "share": "https://pan.quark.cn/s/3492aed8d601",
    "passcode": "",
    "promo": ""
-  },
-  "baidu": {
-   "share": "",
-   "passcode": "",
-   "promo": ""
   }
  },
  "SW-025": {
@@ -340,11 +275,6 @@
   "summary": "ShareX 是 4.2 万星的截图/录屏/标注全家桶：区域截图、滚动截屏、录屏 GIF、屏幕取色、贴图、OCR 文字识别、自动上传到网盘或图床——Windows 上截图工具的天花板，官方便携版解压即用。",
   "quark": {
    "share": "https://pan.quark.cn/s/7ad1089f7dac",
-   "passcode": "",
-   "promo": ""
-  },
-  "baidu": {
-   "share": "",
    "passcode": "",
    "promo": ""
   }
@@ -356,11 +286,6 @@
    "share": "https://pan.quark.cn/s/0383f138a5ca",
    "passcode": "",
    "promo": ""
-  },
-  "baidu": {
-   "share": "",
-   "passcode": "",
-   "promo": ""
   }
  },
  "SW-027": {
@@ -368,6 +293,57 @@
   "summary": "qBittorrent 是 4.2 万星的开源 BT 客户端：无广告、无捆绑、界面干净，功能对标 uTorrent 完整替代——种子/磁力链接、RSS 订阅、远程 Web 管理、顺序下载预览。下载学习资源的经典之选。",
   "quark": {
    "share": "https://pan.quark.cn/s/1781fc1d3730",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-028": {
+  "title": "scrcpy 安卓投屏控制神器",
+  "summary": "scrcpy 是 15.6 万星的开源安卓投屏神器（Apache-2.0）：通过 ADB 把手机屏幕搬进电脑窗口，免 root、手机不装 App，35~70ms 低延迟，支持键鼠操控、剪贴板同步、拖拽安装 APK、熄屏投屏与 Wi-Fi 无线连接。v5.0.1，Windows/macOS/Linux 全平台。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/4f6746335f6d",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-029": {
+  "title": "Rufus U盘启动盘制作工具",
+  "summary": "Rufus 是 3.8 万星的开源 U 盘启动盘制作工具（GPL-3.0）：单文件 1.5MB 免安装，写入速度领先，UEFI:NTFS 双引导解决 4GB 大文件限制，内置绕过 Win11 TPM/安全启动检测与本地账户创建，支持 Windows To Go。当前版本 4.16。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/f0ba8408535e",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-030": {
+  "title": "YARA 恶意软件规则匹配引擎",
+  "summary": "YARA 是 VirusTotal 出品的恶意软件特征匹配引擎（BSD-3，万星）：安全圈事实标准的『画通缉令』语言——文本/十六进制/正则三段规则，pe/elf/hash/math 模块直查文件结构，yara-python 可脚本化批量筛查。当前版本 4.6.0。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/e7947ec69058",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-031": {
+  "title": "TestDisk PhotoRec 数据恢复双剑",
+  "summary": "TestDisk + PhotoRec 是开源数据恢复双剑（GPL-2.0，二十年长青）：TestDisk 修分区表/引导扇区/找回丢失分区，PhotoRec 按文件头签名捞数据、支持 480 多种格式。免费替代商业恢复软件的标杆。当前稳定版 7.2。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/8898e528ea94",
    "passcode": "",
    "promo": ""
   },
