@@ -408,5 +408,61 @@
    "passcode": "",
    "promo": ""
   }
+ },
+ "SW-036": {
+  "title": "Bulk Crap Uninstaller 批量卸载神器",
+  "summary": "Bulk Crap Uninstaller 是开源卸载工具里的全能选手（Apache-2.0，2.3 万星）：批量选中+自动应答静默卸载整条队列，卸完主动扫注册表与数据目录残留，识别商店应用/Steam 游戏/孤儿卸载条目。当前版本 6.3.0，清理旧电脑与团队机器标准化清理的正解。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/24b41e75fa33",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-037": {
+  "title": "TranslucentTB 任务栏透明工具",
+  "summary": "TranslucentTB 是 Windows 任务栏透明化的标准答案（GPL-3.0，2.1 万星）：透明/模糊/亚克力三种材质，招牌 Dynamic Mode 在窗口最大化时自动恢复不透明，美化与日用两不误。几 MB 常驻、无广告无捆绑，当前版本 2026.4。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/83c1e57a9ed2",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-038": {
+  "title": "capa 恶意软件能力识别",
+  "summary": "capa 是 Mandiant FLARE 团队开源的恶意软件能力识别框架（Apache-2.0，6400+ 星）：800+ 行为签名规则自动识别样本能力——键盘记录、C2 通信、持久化、反调试，输出带 MITRE ATT&CK 映射的能力清单，样本分诊的标准起手式。当前版本 10.0.0。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/4649302e6958",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
+ },
+ "SW-039": {
+  "title": "FLOSS 混淆字符串自动提取",
+  "summary": "FLOSS 是 FLARE 出品的混淆字符串自动提取工具（Apache-2.0，4200+ 星）：普通 strings 看不到的栈字符串与编码字符串，它用模拟执行自动拼回/解密——C2 域名、互斥量、配置密钥几分钟到手。与 capa 组成样本分析双联，当前版本 3.2.0。",
+  "quark": {
+   "share": "https://pan.quark.cn/s/1cdd0734eb79",
+   "passcode": "",
+   "promo": ""
+  },
+  "baidu": {
+   "share": "",
+   "passcode": "",
+   "promo": ""
+  }
  }
 }
